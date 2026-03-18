@@ -1,0 +1,4 @@
+[dotenv@17.3.1] injecting env (12) from .env.local -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[SYNC] Starting Google Forms sync...
+[SYNC] Found 68 total responses in Google Form.
+[SYNC] Done! Processed 68 form responses. Linked to sessions: 68. Unlinked (No session found): 0

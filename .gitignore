@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.env.local
+*.pem
+service-account.json
+*-firebase-adminsdk-*.json
+bs-flow-*.json
+.DS_Store
